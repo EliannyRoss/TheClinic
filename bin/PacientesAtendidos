@@ -1,0 +1,12 @@
+Patient [fullName=Juan Cerro, birthday=1950-05-26, phoneNum=123-456-7891, address=unlugarbox, motivoVisista=chequeo, iD=103, arrivalDate=2024-11-19, arrivalTime=15:17:30.516746800, leaveTime=15:40:40.922073200]
+Tiempo de espera 00:23. Average time at the moment is: 23 minutes.
+Patient [fullName=JUAN PUEBLO, birthday=1952-04-01, phoneNum=111-111-1111, address=PORAHI, motivoVisista=CHEQUEO, iD=105, arrivalDate=2024-11-19, arrivalTime=15:33:09.297021200, leaveTime=15:47:05.043214900]
+Tiempo de espera 00:14. Average time at the moment is: 18 minutes.
+Patient [fullName=Pedro Ross, birthday=1999-03-04, phoneNum=234-576-2121, address=otrolugarbox, motivoVisista=psicologo, iD=104, arrivalDate=2024-11-19, arrivalTime=15:17:30.517746900, leaveTime=15:54:41.250517300]
+Tiempo de espera 00:37. Average time at the moment is: 18 minutes.
+Patient [fullName=Erika Gonzales, birthday=1970-12-25, phoneNum=333-333-3333, address=unlugarmaslejos, motivoVisista=chequeo, iD=105, arrivalDate=2024-11-19, arrivalTime=15:17:30.517746900, leaveTime=15:54:43.522427600]
+Tiempo de espera 00:37. Average time at the moment is: 13 minutes.
+Patient [fullName=Asael Guzman, birthday=2004-03-22, phoneNum=787-101-5479, address=hc01box8735, motivoVisista=chequeo, iD=101, arrivalDate=2024-11-19, arrivalTime=15:17:30.514762700, leaveTime=15:54:44.771946500]
+Tiempo de espera 00:37. Average time at the moment is: 10 minutes.
+Patient [fullName=Brian Acevedo, birthday=2005-01-03, phoneNum=787-432-9250, address=yrdlago, motivoVisista=chequeo, iD=102, arrivalDate=2024-11-19, arrivalTime=15:17:30.515746800, leaveTime=15:54:46.338470500]
+Tiempo de espera 00:37. Average time at the moment is: 7 minutes.
